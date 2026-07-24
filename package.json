@@ -1,0 +1,8 @@
+{
+  "name": "ai-resume-analyzer",
+  "version": "1.0.0",
+  "description": "AI-powered Resume Analyzer & ATS Score Checker",
+  "author": "Your Name",
+  "license": "MIT",
+  "private": true
+}
